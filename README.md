@@ -5,6 +5,11 @@ PMI市场部的内容工作Skill集合，供同事使用自己的Agent安装与�
 | Skill | 用途 | 状态 |
 |---|---|---|
 | [optimize-pr-geo](skills/optimize-pr-geo/SKILL.md) | 新闻稿、PR稿和品牌文章的内容传播与GEO优化 | Draft |
+| [pmi-china-blog-localization](skills/pmi-china-blog-localization/SKILL.md) | PMI Global 博客中文译编、有出处的中国实践与编辑交稿 | Draft |
+
+## PMI Global 博客中文本地化
+
+同事可将单个 ZIP 上传到 ChatGPT 的 Skills 页面，随后在新对话中选中该 Skill，并提供英文链接或全文。试用版本为 `0.1.0-draft.1`。[下载 ChatGPT 安装包](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-localization.zip) · [安装步骤和首次试用示例](docs/pmi-china-blog-localization-chatgpt.md)
 
 ## 新闻与PR稿 GEO 内容优化
 

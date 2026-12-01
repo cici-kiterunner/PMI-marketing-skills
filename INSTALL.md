@@ -1,5 +1,7 @@
 # 安装与更新指南
 
+安装博客中文本地化 Skill 请使用[专用 ZIP 和 ChatGPT 安装步骤](docs/pmi-china-blog-localization-chatgpt.md)。下面的命令与版本校验适用于新闻与 PR 稿的 `optimize-pr-geo`。
+
 适用版本：`0.1.0-draft.1`。这是一份可移植Skill，不是浏览器扩展、模型或独立软件。
 
 ## 1 使用Agent安装
