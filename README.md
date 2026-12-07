@@ -2,10 +2,25 @@
 
 PMI市场部的内容工作Skill集合，供同事使用自己的Agent安装与试用。当前包含以下Skill：
 
-| Skill | 用途 | 状态 |
-|---|---|---|
-| [optimize-pr-geo](skills/optimize-pr-geo/SKILL.md) | 新闻稿、PR稿和品牌文章的内容传播与GEO优化 | Draft |
-| [pmi-china-blog-localization](skills/pmi-china-blog-localization/SKILL.md) | PMI Global 博客中文译编、有出处的中国实践与编辑交稿 | Draft |
+| 分类 | Skill 与源码 | 用途 | 安装包 |
+|---|---|---|---|
+| Persona | [alex-chen-pmp](skills/alex-chen-pmp/SKILL.md) | Alex Chen · 资深项目经理与 PMP 持证人 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/alex-chen-pmp.zip) |
+| Persona | [maya-reyes-lnd](skills/maya-reyes-lnd/SKILL.md) | Maya Reyes · 学习与人才发展负责人 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/maya-reyes-lnd.zip) |
+| Persona | [daniel-johnson-coo](skills/daniel-johnson-coo/SKILL.md) | Daniel Johnson · 企业首席运营官 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/daniel-johnson-coo.zip) |
+| Persona | [sarah-wallace-scrum-master](skills/sarah-wallace-scrum-master/SKILL.md) | Sarah Wallace · Scrum Master 与敏捷交付负责人 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/sarah-wallace-scrum-master.zip) |
+| Persona | [victoria-pmo](skills/victoria-pmo/SKILL.md) | Victoria · 企业 PMO 与战略组合管理负责人 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/victoria-pmo.zip) |
+| Persona | [sabrina-impact-delivery-analyst](skills/sabrina-impact-delivery-analyst/SKILL.md) | Sabrina · 职业早期的影响力交付分析师 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/sabrina-impact-delivery-analyst.zip) |
+| 内容评审 | [content-review](skills/content-review/SKILL.md) | 从指定角色视角完成六步定性评审 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/content-review.zip) |
+| 内容评审 | [one-on-one-feedback](skills/one-on-one-feedback/SKILL.md) | 从指定角色获取简短的第一人称反应 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/one-on-one-feedback.zip) |
+| 内容制作 | [pmi-china-blog-builder](skills/pmi-china-blog-builder/SKILL.md) | 根据简报和来源起草中国站原创博客 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-builder.zip) |
+| 内容制作 | [pmi-china-web-metadata](skills/pmi-china-web-metadata/SKILL.md) | 为网页准备搜索标题、摘要和页面交接字段 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-web-metadata.zip) |
+| 内容制作 | [pmi-china-blog-localization](skills/pmi-china-blog-localization/SKILL.md) | 将 Global 博客译编为可审阅的中文稿 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-localization.zip) |
+| 内容制作 | [pmi-china-blog-faq](skills/pmi-china-blog-faq/SKILL.md) | 从成稿提取可回指正文的中国站 FAQ | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-faq.zip) |
+| 网站审计 | [pmi-china-seo-audit](skills/pmi-china-seo-audit/SKILL.md) | 核查页面与技术 SEO，列出证据和复核办法 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-seo-audit.zip) |
+| 品牌审核 | [pmi-china-brand-review](skills/pmi-china-brand-review/SKILL.md) | 审核品牌口径、术语及传播表达 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-brand-review.zip) |
+| 传播优化 | [optimize-pr-geo](skills/optimize-pr-geo/SKILL.md) | 新闻稿、PR 稿及品牌稿件内容传播与 GEO 优化 | [安装说明](INSTALL.md) |
+
+表中每个「下载 ZIP」对应一个可单独安装的 Skill。使用 ChatGPT 的同事可先下载所选行的 ZIP，再在支持上传自定义 Skill 的工作区中上传该文件。具体操作可参考[以博客本地化为例的安装说明](docs/pmi-china-blog-localization-chatgpt.md)。做模拟评审时，可搭配一个角色和一种反馈方式，例如用 `alex-chen-pmp` 和 `content-review` 审阅同一份稿件。部分说明中提到的 `focus-group` 仅随团队本地合集提供。
 
 ## PMI Global 博客中文本地化
 
