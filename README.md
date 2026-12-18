@@ -14,7 +14,7 @@ PMI 市场团队在这里共同维护用于内容制作、受众模拟、稿件�
 | Persona | [sabrina-impact-delivery-analyst](skills/sabrina-impact-delivery-analyst/SKILL.md) | Sabrina · 职业早期的影响力交付分析师 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/sabrina-impact-delivery-analyst.zip) |
 | 内容评审 | [content-review](skills/content-review/SKILL.md) | 从指定角色视角完成六步定性评审 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/content-review.zip) |
 | 内容评审 | [one-on-one-feedback](skills/one-on-one-feedback/SKILL.md) | 从指定角色获取简短的第一人称反应 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/one-on-one-feedback.zip) |
-| 内容制作 | [pmi-china-blog-builder](skills/pmi-china-blog-builder/SKILL.md) | 根据简报和来源起草中国站原创博客 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-builder.zip) |
+| 内容制作 | [pmi-china-blog-builder](skills/pmi-china-blog-builder/SKILL.md) | 依据原始资料起草中国站博客，检查来源、计算、结构和交稿质量 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-builder.zip) |
 | 内容制作 | [pmi-china-web-metadata](skills/pmi-china-web-metadata/SKILL.md) | 为网页准备搜索标题、摘要和页面交接字段 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-web-metadata.zip) |
 | 内容制作 | [pmi-china-blog-localization](skills/pmi-china-blog-localization/SKILL.md) | 将 Global 博客译编为可审阅的中文稿 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-localization.zip) |
 | 内容制作 | [pmi-china-blog-faq](skills/pmi-china-blog-faq/SKILL.md) | 从成稿提取可回指正文的中国站 FAQ | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-faq.zip) |
@@ -29,6 +29,14 @@ PMI 市场团队在这里共同维护用于内容制作、受众模拟、稿件�
 - **准备对外发言** 时，向 `pmi-message-creation` 提供场合、主题、听众和目标，并附上本次可使用的 Message House 或公开资料。安装包内含[五个主题的选用指南](skills/pmi-message-creation/references/message-houses.md)，不含内部原文和销售数据。
 - **开展模拟评审** 时，选择一个 Persona 和一种评审方式。例如，搭配 `alex-chen-pmp` 和 `content-review`，从资深项目经理的视角逐项审阅稿件。模拟结果可帮助发现待验证的问题，实际受众反馈需另行收集。
 - **优化新闻稿或 PR 稿** 时，按 [`optimize-pr-geo` 安装指南](INSTALL.md) 安装完整目录，使用示例见下文。
+
+## 中国站原创博客
+
+`pmi-china-blog-builder` 根据 brief、原始资料和当前中国站供稿模板起草原创博客。交稿前检查标题与开头去重、标准与统计来源、示例计算、读者行动、引用与链接；生成文件时检查渲染版式，并列明编辑和专家待核事项。
+
+按任务提供适用的中国语境资料、网站架构、相邻稿件和 PMI 编辑规范。安装包附有[供稿字段摘要](skills/pmi-china-blog-builder/references/blog-fields.md)，取得当次团队模板后以该版本交稿。需要原稿译编时使用 `pmi-china-blog-localization`。
+
+[下载原创博客 Skill 安装包](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-builder.zip)
 
 ## PMI Global 博客中文本地化
 
@@ -111,3 +119,4 @@ PMI 市场团队在这里共同维护用于内容制作、受众模拟、稿件�
 `optimize-pr-geo` 采用独立编写的工作方法，流程和检查项参考了 [Aaron 的 GEO Content Optimizer](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/implement/geo-content-optimizer)，未移植其评分系统、技术 SEO 功能或服务依赖。PMI 规范摘要依据 2026 年 6 月版资料编写，品牌语气请参照适用的 Marketing Portal 规则。
 
 提交反馈时，请附上原句、建议改法和理由。评审时请记录采纳或未采纳的原因，区分个人措辞偏好与团队共识。当前版本保留草稿状态，更新时请一并维护版本号、校验清单和说明。
+
