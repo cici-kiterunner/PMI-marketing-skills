@@ -18,6 +18,7 @@ PMI 市场团队在这里共同维护用于内容制作、受众模拟、稿件�
 | 内容制作 | [pmi-china-web-metadata](skills/pmi-china-web-metadata/SKILL.md) | 为网页准备搜索标题、摘要和页面交接字段 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-web-metadata.zip) |
 | 内容制作 | [pmi-china-blog-localization](skills/pmi-china-blog-localization/SKILL.md) | 将 Global 博客译编为可审阅的中文稿 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-localization.zip) |
 | 内容制作 | [pmi-china-blog-faq](skills/pmi-china-blog-faq/SKILL.md) | 从成稿提取可回指正文的中国站 FAQ | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-faq.zip) |
+| 内容制作 | [pmi-message-creation](skills/pmi-message-creation/SKILL.md) | 依据 PMI Message House 起草高管发言、媒体问答和演示提纲 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-message-creation.zip) |
 | 网站审计 | [pmi-china-seo-audit](skills/pmi-china-seo-audit/SKILL.md) | 核查页面与技术 SEO，列出证据和复核办法 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-seo-audit.zip) |
 | 品牌审核 | [pmi-china-brand-review](skills/pmi-china-brand-review/SKILL.md) | 审核品牌口径、术语及传播表达 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-brand-review.zip) |
 | 传播优化 | [optimize-pr-geo](skills/optimize-pr-geo/SKILL.md) | 新闻稿、PR 稿及品牌稿件内容传播与 GEO 优化 | [安装说明](INSTALL.md) |
@@ -25,6 +26,7 @@ PMI 市场团队在这里共同维护用于内容制作、受众模拟、稿件�
 ## 安装与使用
 
 - **使用 ChatGPT** 时，下载所选 Skill 的 ZIP 文件，保留压缩格式，上传到支持自定义 Skill 的工作区。每个 ZIP 均可独立安装。具体操作见[安装说明与示例](docs/pmi-china-blog-localization-chatgpt.md)。
+- **准备对外发言** 时，向 `pmi-message-creation` 提供场合、主题、听众和目标，并附上本次可使用的 Message House 或公开资料。安装包内含[五个主题的选用指南](skills/pmi-message-creation/references/message-houses.md)，不含内部原文和销售数据。
 - **开展模拟评审** 时，选择一个 Persona 和一种评审方式。例如，搭配 `alex-chen-pmp` 和 `content-review`，从资深项目经理的视角逐项审阅稿件。模拟结果可帮助发现待验证的问题，实际受众反馈需另行收集。
 - **优化新闻稿或 PR 稿** 时，按 [`optimize-pr-geo` 安装指南](INSTALL.md) 安装完整目录，使用示例见下文。
 
