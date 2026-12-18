@@ -1,6 +1,8 @@
-# PMI marketing skills
+# PMI Marketing Skills
 
-PMI市场部的内容工作Skill集合，供同事使用自己的Agent安装与试用。当前包含以下Skill：
+PMI 市场团队在这里共同维护用于内容制作、受众模拟、稿件评审和网站优化的 Agent Skills。按任务选择下表中的 Skill，点击名称查看源码，或从「安装包」一栏获取对应文件和安装说明。
+
+## Skill 目录
 
 | 分类 | Skill 与源码 | 用途 | 安装包 |
 |---|---|---|---|
@@ -20,89 +22,90 @@ PMI市场部的内容工作Skill集合，供同事使用自己的Agent安装与�
 | 品牌审核 | [pmi-china-brand-review](skills/pmi-china-brand-review/SKILL.md) | 审核品牌口径、术语及传播表达 | [下载 ZIP](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-brand-review.zip) |
 | 传播优化 | [optimize-pr-geo](skills/optimize-pr-geo/SKILL.md) | 新闻稿、PR 稿及品牌稿件内容传播与 GEO 优化 | [安装说明](INSTALL.md) |
 
-表中每个「下载 ZIP」对应一个可单独安装的 Skill。使用 ChatGPT 的同事可先下载所选行的 ZIP，再在支持上传自定义 Skill 的工作区中上传该文件。具体操作可参考[以博客本地化为例的安装说明](docs/pmi-china-blog-localization-chatgpt.md)。做模拟评审时，可搭配一个角色和一种反馈方式，例如用 `alex-chen-pmp` 和 `content-review` 审阅同一份稿件。部分说明中提到的 `focus-group` 仅随团队本地合集提供。
+## 安装与使用
+
+- **使用 ChatGPT** 时，下载所选 Skill 的 ZIP 文件，保留压缩格式，上传到支持自定义 Skill 的工作区。每个 ZIP 均可独立安装。具体操作见[安装说明与示例](docs/pmi-china-blog-localization-chatgpt.md)。
+- **开展模拟评审** 时，选择一个 Persona 和一种评审方式。例如，搭配 `alex-chen-pmp` 和 `content-review`，从资深项目经理的视角逐项审阅稿件。模拟结果可帮助发现待验证的问题，实际受众反馈需另行收集。
+- **优化新闻稿或 PR 稿** 时，按 [`optimize-pr-geo` 安装指南](INSTALL.md) 安装完整目录，使用示例见下文。
 
 ## PMI Global 博客中文本地化
 
-同事可将单个 ZIP 上传到 ChatGPT 的 Skills 页面，随后在新对话中选中该 Skill，并提供英文链接或全文。试用版本为 `0.1.0-draft.1`。[下载 ChatGPT 安装包](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-localization.zip) · [安装步骤和首次试用示例](docs/pmi-china-blog-localization-chatgpt.md)
+`pmi-china-blog-localization` · 试用版 `0.1.0-draft.1`
 
-## 新闻与PR稿 GEO 内容优化
+在新对话中选中该 Skill，提供英文博客链接或全文。若需补充中国实践，可附上获准使用的术语表、案例和供稿模板。
 
-**Draft `0.1.0-draft.1` · 市场部内部试用**
+[下载 ChatGPT 安装包](https://github.com/cici-kiterunner/PMI-marketing-skills/raw/refs/heads/main/packages/pmi-china-blog-localization.zip) · [安装步骤和首次试用示例](docs/pmi-china-blog-localization-chatgpt.md)
 
-连接内容传播与GEO优化：基于文章本身的观点、事实和传播目标，让内容更容易被人理解、被AI准确识别和摘引。保留新闻价值、中文表达和品牌口径，由编辑决定是否采纳每一项建议。
+## 新闻稿与 PR 稿的 GEO 优化
 
-## 同事可以拿它做什么
+`optimize-pr-geo` · 草稿版 `0.1.0-draft.1`
 
-适用于第三方媒体、微信公众号、官网发布前的新闻稿、PR稿和品牌文章。上传或粘贴原稿就能开始；渠道、受众、核心目标及不可改部分，有的话一起提供。
+适用于计划在第三方媒体、微信公众号或官网发布的新闻稿、PR 稿和品牌文章。上传或粘贴原稿，尽量注明发布渠道、目标读者、传播目标和必须保留的内容。
 
-每次运行的顺序：
+### 评审与交付
 
-1. **改稿前反馈**：推测文章可回答的读者问题、拟传递答案、对应理念/品牌/增长目标及原文支持程度；默认反馈后直接继续工作。
-2. **修改对照Word**：新增标黄、删除加删除线，替换同时显示新旧文。保留适当的原标题、引言及已提供配图。
-3. **重点修改说明**：3–5项意见、采用标准、预期帮助与取舍，区分建议采纳、可选优化、待确认后处理。
-4. **下一步动作**：最多3项。可以部分采纳、保留原文或继续修改，不自动审批、发稿或联系媒体。
+1. **改稿前反馈**会列出读者可能提出的问题、文章给出的答案、对应的传播目标和原文依据。反馈后默认继续改稿。
+2. **Word 修改对照稿**用黄色高亮标记新增文字，用删除线标记删去的文字。替换处保留新旧两版，酌情保留原标题、引言和原稿配图。
+3. **重点修改说明**列出 3–5 项关键改动，解释判断依据、预期效果和取舍，并区分建议采纳、可选优化和待确认事项。
+4. **后续建议**最多列出 3 项。编辑可逐项决定是否采纳。该 Skill 不会自动审批、发稿或联系媒体。
 
-**预期效果**是传播意图更清楚、信息关系更明确、事实归属更可靠、摘引后更少失真；不承诺AI引用率、流量、考试报名或续证增长。
+优化目标是让读者更容易理解文章，让 AI 在摘引时准确保留观点、事实及其来源。实际引用率、流量、考试报名和续证表现需另行评估。
 
-## 三个传播目标
+### 传播目标
 
-| 目标 | 文章合适时重点支持 |
+| 目标 | 评审重点 |
 |---|---|
-| 理念 | 帮助读者理解项目管理的价值与实践 |
-| 品牌 | 用有依据的内容体现PMI专业性和差异，不作无证据的协会优劣比较 |
-| 增长 | 支持考试报名、持证后的持续参与与续证；培训由授权合作伙伴提供，培训招生不等同于PMI自身增长目标 |
+| 理念 | 帮助读者理解项目管理的价值与实践。 |
+| 品牌 | 用有依据的内容体现 PMI 的专业性与特点，避免缺乏证据的协会比较。 |
+| 增长 | 支持考试报名、持证后的持续参与和续证。培训由授权合作伙伴提供，培训招生与 PMI 自身的增长目标分开衡量。 |
 
-三个目标按文章实际取舍，不必每篇写齐。产品和认证是承接内容，不能为了GEO强行插入。不编造数据、背书、嘉宾观点或产品功能，不强制FAQ、问句标题、固定段长或关键词次数。
+根据原稿选择适用的目标，只在内容相关时引入产品或认证。不得编造数据、背书、嘉宾观点或产品功能。FAQ、问句标题、段落长度和关键词频次均按稿件需要处理。
 
-## 最简单的安装方式
+### 通过 Agent 安装 `optimize-pr-geo`
 
-把下面这段话发给具备仓库读取及本地安装能力的Agent：
-
-```text
-请安装这个仓库中的 optimize-pr-geo Skill：
-https://github.com/cici-kiterunner/PMI-marketing-skills
-先阅读 README.md 和 INSTALL.md，再按你所在Agent的官方安装机制安装完整的 skills/optimize-pr-geo 文件夹。
-若是本地Codex或Claude Code，优先按我的使用范围选择用户级或项目级安装；不清楚范围时问我这一个问题。
-若宿主有原生Skill管理器，优先使用原生流程，不直接覆盖托管文件。
-先检查是否已有同名版本，更新前保留备份，不改写Skill规则。
-验证主文件、所有references及版本完整，告诉我安装位置和调用方法。
-如仓库权限或Word生成能力不足，请具体说明；不要索取或输出密码/令牌。
-```
-
-仓库为私有时，同事及其Agent都需要已获授权的读取方式。仓库网页能打开，不代表Agent环境已具备访问权限。
-
-完整步骤见 **[INSTALL.md](INSTALL.md)**；首次使用与反馈示例见 **[USAGE.md](USAGE.md)**。
-
-## 快速使用
+在具备仓库读取和本地安装权限的 Agent 中使用以下指令。
 
 ```text
-请用 optimize-pr-geo 优化附件稿件，发布渠道是微信公众号。
-核心观点请保留，先告诉我你推测的用户问题与传播目标，再给标黄和删除线的Word对照稿。
+请从 https://github.com/cici-kiterunner/PMI-marketing-skills 安装 optimize-pr-geo。
+先阅读 README.md 和 INSTALL.md，再按当前 Agent 的安装机制安装完整的 skills/optimize-pr-geo 文件夹。
+在本地 Codex 或 Claude Code 中，根据使用范围选择用户级或项目级安装。范围不明确时请先确认。
+如有原生 Skill 管理器，请优先使用，避免直接覆盖托管文件。
+检查是否已有同名版本，更新前保留备份，不改写 Skill 规则。
+验证主文件、references 目录及版本完整性，返回安装位置和调用方法。
+如缺少仓库读取权限或 Word 生成能力，请说明具体限制。不要索取或输出密码或令牌。
 ```
 
-Claude Code可输入 `/optimize-pr-geo`；本地Codex可显式提及 `$optimize-pr-geo`。其他Agent按自己的Skill选择器或调用机制使用。
+安装前请确认运行 Agent 的环境可以访问仓库。手动安装、更新与故障排查见 [INSTALL.md](INSTALL.md)，使用和反馈示例见 [USAGE.md](USAGE.md)。
 
-## 环境要求与试用状态
+### 调用示例
 
-- Skill本身是Markdown规则与参考资料，不需要单独API Key、MCP服务或常驻进程；Agent自身的模型和账号要求不包含在内。
-- 安装脚本仅使用Python 3.9或更新版本的标准库；需要先取得仓库读取权限。使用Agent安装不要求同事手工运行脚本。
-- Word交付需要Agent已有文件生成能力，例如python-docx或等效工具；版式检查需要可用的渲染能力。Skill不自动安装软件或赋予这些能力。缺少能力时必须明确说明。
-- 已在当前环境用两篇真实稿件迭代流程，并做结构校验；本地安装脚本仅作隔离目录测试，尚未完整验证所有Agent、操作系统和模型的端到端表现。
-- 本仓库不包含新闻稿原件、实验对照Word、配图或PMI指南PDF；只包含规则、必要规范摘要与少量标题校准实例。规范摘要不替代当前批准资料。
+```text
+请用 optimize-pr-geo 优化附件中的微信公众号稿件，保留核心观点。
+先列出读者可能提出的问题和原稿的传播目标，再生成一份标有黄色高亮和删除线的 Word 对照稿。
+```
 
-## 仓库内容
+在 Claude Code 中可输入 `/optimize-pr-geo`，在本地 Codex 中可输入 `$optimize-pr-geo`。其他 Agent 可通过各自的 Skill 选择器或调用方式使用。
+
+### 运行环境与验证范围
+
+- 该 Skill 由 Markdown 规则和参考资料组成，无需单独配置 API Key、MCP 服务或常驻进程。模型和账号要求取决于运行它的 Agent。
+- 本地安装脚本仅依赖 Python 3.9 或更高版本的标准库。通过 Agent 安装时，无需手动运行脚本。
+- 生成 Word 对照稿需要 `python-docx` 或同类工具，检查版式需要文档渲染能力。该 Skill 不会自动安装软件或授予权限。若缺少相关能力，需说明受影响的交付内容。
+- 改稿流程已用两篇真实稿件试验，并完成结构校验。本地安装脚本仅在隔离目录中测试过，尚未覆盖所有 Agent、操作系统和模型组合。
+- 仓库保留规则、必要的规范摘要和少量标题示例，不含新闻稿原件、测试对照稿、配图或 PMI 指南 PDF。规范以当前获批资料为准。
+
+### `optimize-pr-geo` 相关文件
 
 | 文件或目录 | 用途 |
 |---|---|
-| `skills/optimize-pr-geo/` | 完整可安装Skill及参考资料 |
-| `INSTALL.md` | Agent安装、手动安装、更新与故障排查 |
-| `USAGE.md` | 同事使用示例与验收方式 |
-| `scripts/install_skill.py` | 本地Codex/Claude Code安装辅助，支持预览、备份更新 |
-| `VERSION`、`manifest.json` | 草稿版本及Skill文件校验值 |
+| `skills/optimize-pr-geo/` | 完整的 Skill 及参考资料 |
+| `INSTALL.md` | Agent 安装、手动安装、更新与故障排查 |
+| `USAGE.md` | 使用示例、反馈与验收方法 |
+| `scripts/install_skill.py` | 本地 Codex 和 Claude Code 安装脚本，支持预览和更新前备份 |
+| `VERSION`、`manifest.json` | 草稿版本号及 Skill 文件校验值 |
 
-## 来源与维护
+### 来源与维护
 
-工作方法独立编写，参考[Aaron的GEO Content Optimizer](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/implement/geo-content-optimizer)的流程分层与检查思路，未移植其评分系统、技术SEO或服务依赖。PMI规范摘要依据团队提供的June 2026版本制作，品牌语气仍需参考适用的Marketing Portal规则。
+`optimize-pr-geo` 采用独立编写的工作方法，流程和检查项参考了 [Aaron 的 GEO Content Optimizer](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/main/seo-geo/implement/geo-content-optimizer)，未移植其评分系统、技术 SEO 功能或服务依赖。PMI 规范摘要依据 2026 年 6 月版资料编写，品牌语气请参照适用的 Marketing Portal 规则。
 
-保持当前版本为Draft。团队反馈应包含具体原句、建议修改、采用或不采用的原因；一次个人措辞选择不自动变成全团队强制规则。更新后同步维护版本号、校验清单及说明。
+提交反馈时，请附上原句、建议改法和理由。评审时请记录采纳或未采纳的原因，区分个人措辞偏好与团队共识。当前版本保留草稿状态，更新时请一并维护版本号、校验清单和说明。
